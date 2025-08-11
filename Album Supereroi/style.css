@@ -1,0 +1,198 @@
+@font-face {
+  font-family: marvelComic;
+  src: url(AvengeroRegular-zvgl.ttf);
+}
+
+body, html {
+    height: 100%;
+    font-family: marvelComic;
+    background-color: darkred;
+  }
+  
+
+  
+  /* Add styles to the form container */
+  .container {
+    padding: 20px;
+    margin-left: auto;
+    width: 500px;
+    background-color: white;
+    border-radius: 8px;
+  }
+  
+  /* Full-width input fields */
+  input[type=text], input[type=password] {
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0 22px 0;
+    border: none;
+    background: #f1f1f1;
+  }
+  
+  input[type=text]:focus, input[type=password]:focus {
+    background-color: #ddd;
+    outline: none;
+  }
+  
+  /* Set a style for the submit button */
+  .btn {
+    background-color: orange;
+    color: white;
+    padding: 16px 20px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    opacity: 0.9;
+  }
+  
+  .btn:hover {
+    opacity: 1;
+  }
+
+  .card {
+    width: 300px;
+    border: 10px solid black;
+    border-radius: 20px;
+    margin: 70px;
+    
+  }
+  
+  .card .content {
+    padding: 10px;
+    margin-top: 10px;
+  }
+
+  .card .img{
+    width: 100%;
+    height: auto;
+  }
+
+  .card h2 {
+    margin: 10px;
+    text-align: center;
+  }
+
+  .card:hover {
+    box-shadow: 2px 20px 16px 20px rgba(0,0,0,0.2);
+  }
+
+  .hidden {
+    display: none;
+  }
+  
+  #modificaUtenteForm label,
+    #modificaUtenteForm input {
+        color: white;
+  }
+
+  .trapezio-button {
+    padding: 10px 20px;
+    border: none;
+    background-color: orange;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+    cursor: pointer;
+    overflow: hidden;
+    margin: 0 10px;
+  }
+  
+  .trapezio-button:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -10%;
+    width: 120%;
+    height: 100%;
+    background-color: orangered;
+    transform-origin: top left;
+    opacity: 0.7;
+    transition: transform 0.3s;
+    z-index: -1;
+  }
+  
+  .trapezio-button:hover:before {
+    transform: skewX(0);
+    left: 0;
+  }
+
+  .center-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  /* Applica questo stile ai bottoni specifici */
+  #bottoneVisualizza {
+    margin: 20px;
+  }
+  
+  #modificaUtenteButton {
+    margin: 20px;
+  }
+  
+  #vaiAgliScambiButton {
+    margin: 20px;
+  }
+
+
+ #carte-in-scambio {
+  top: 65px;
+  right: 2%;
+  width: 600px;
+  padding: 10px;
+}
+
+.coppia-scambio {
+  display: flex;
+}
+
+.coppia-scambio .card {
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.coppia-scambio .card:last-child {
+  margin-right: 0;
+}
+
+.accept-button{
+  padding: 7px;
+  margin: 20px;
+  margin-left: 150px;
+}
+
+.reject-button{
+  padding: 7px;
+  margin-left: 70px;
+}
+
+header.jumbotron {
+  background-image: url('229965.jpg');
+  background-size: cover; 
+  background-position: center; 
+  color: white; 
+  padding: 100px 0;
+}
+
+#deleteUserButton {
+  background: none;
+  border: none;
+  color: white;
+  padding: 0;
+  font-size: 16px;
+  cursor: pointer;
+  right: 100%;
+}
+
+.user-info-container {
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 2px solid #fff;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 20px;
+  margin-right: auto;
+  margin-left: auto;
+  max-width: 400px;
+}

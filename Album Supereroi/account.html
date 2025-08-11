@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="it">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+		<link rel="stylesheet" href="style.css">
+		
+		<title>Album figurine</title>
+	</head>
+
+<body style="overflow-x: hidden;">
+		
+	<nav class="navbar navbar-expand-lg navbar-dark bg-dark"><!--navbar -->
+		<a class="navbar-brand" href="index.html">ALBUM FIGURINE</a>
+		<div id="navbarNav" class="ml-auto">
+			<ul class="navbar-nav">
+				<li class="nav-item active">
+					<a id="nomeUtente" style="color:brown"><span class="sr-only">(current)</span></a>
+				</li>
+				
+				<li class="nav-item">
+					<a class="nav-link text-light" href="registrazione.html">Registrati</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link text-light" href="login.html">Log In</a>
+				</li>
+				<li class="nav-item" >
+					<button class="nav-link btn btn-link text-light" id="deleteUserButton">Sign Out</button>
+				  </li>
+			</ul>
+		</div>
+	</nav>
+	
+
+	<button type="button" id="bottoneVisualizza" class="trapezio-button">Ottieni 5 Carte (1 credito)</button><!-- Bottone per generare carte -->
+
+	<button class="trapezio-button" id="scambi-button">Vai agli Scambi</a> <!-- Bottone per la pagina degli scambi -->
+
+	<button id="modificaUtenteButton" class="trapezio-button">Modifica I Tuoi Dati</button> <!-- Bottone per la modifica dati utente -->
+	<div style="padding: 10px;">
+  		<div class="row justify-content-center">
+        <form id="modificaUtenteForm" style="display: none;">
+          <label for="inputEmail" class="form-label" style="color: white;">Email</label>
+          <input type="text" class="form-control" style="color: black;" id="inputModificaEmail">
+    
+          <label for="inputPassword" style="color: white;" class="form-label">Password</label>
+          <input type="password" class="form-control" style="color: black;" id="inputModificaPassword">
+      
+          <label for="inputNomeUtente" style="color: white;" class="form-label">Nome Utente</label>
+          <input type="text" class="form-control" style="color: black;" id="inputModificaNomeUtente">
+      
+          <label for="inputFavHero" style="color: white;" class="form-label">Supereroe Preferito</label>
+          <input type="text" class="form-control" style="color: black;" id="inputModificaSupFav">
+    
+          <button type="button" onclick="modificaUtente()" class="btn btn-primary">Conferma</button>
+        </form>
+  </div>
+</div>
+
+<div class="user-info-container">
+	<div class="user-info-box">
+	  <p class="text-light">Benvenuto, <span id="nomeUtenteLoggato"></span></p>
+	  <p class="text-light">Email: <span id="emailUtenteLoggato"></span></p>
+	  <p class="text-light">Supereroe Preferito: <span id="supereroePreferitoUtenteLoggato"></span></p>
+	</div>
+  </div>
+
+
+	<!-- Crediti utente -->
+	<div class="center-container">
+		<p id="creditiUtente" style="color: aliceblue;"></p>
+		<button id="aggiungiCreditiButton" >Aggiungi Crediti</button>
+	  </div>
+<button id="ordinaCarteButton" style="margin-left: 20px;">Ordine alfabetico</button>
+
+	<!-- carte visualizzabili -->	
+	<div id="characters-collection" class="row"></div>
+
+	<footer class="bg-dark text-light text-center py-3">
+        &copy; 2023 Album Figurine Marvel
+    </footer>
+				
+</body>   
+
+<script type="module" src="marvel.js"></script>
+<script src="localstoragelib.js"></script>
+
+<script>
+
+var modificaUtenteButton = document.getElementById("modificaUtenteButton");
+var modificaUtenteForm = document.getElementById("modificaUtenteForm");
+
+modificaUtenteButton.addEventListener("click", function() {
+    if (modificaUtenteForm.style.display == "none" || modificaUtenteForm.style.display == "") {
+            modificaUtenteForm.style.display = "block";
+    } else {
+            modificaUtenteForm.style.display = "none";
+    }
+});
+
+</script>
+</html>
